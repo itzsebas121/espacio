@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 import { BRAND } from "@/lib/brand";
 
 /**
- * Logo de Espacio: dos paneles de vidrio superpuestos sobre el degradado de marca.
+ * Logo de Órbita: dos paneles de vidrio superpuestos sobre el degradado de marca.
  * Diseño: Sebas Dev.
  */
 export function LogoMark({ className }: { className?: string }) {

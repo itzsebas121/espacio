@@ -1,5 +1,5 @@
 /*!
- * Espacio — © Sebastián Tipán · Sebas Dev
+ * Órbita — © Sebastián Tipán · Sebas Dev
  * Aplica todas las migraciones SQL de ./drizzle (tablas, relaciones, funciones y triggers).
  * Se ejecuta solo antes de cada build: una base nueva queda lista en la primera instalación,
  * y una existente recibe únicamente las migraciones que le falten.

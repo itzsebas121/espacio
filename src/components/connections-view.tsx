@@ -188,13 +188,13 @@ export function ConnectionsView({ tokens }: { tokens: Token[] }) {
           </TabsList>
           <TabsContent value="code" className="flex flex-col gap-2">
             <p className="text-sm text-muted-foreground">Ejecuta en una terminal:</p>
-            <CopyBlock text={`claude mcp add --transport http espacio ${url} --header "Authorization: Bearer ${token}"`} />
+            <CopyBlock text={`claude mcp add --transport http orbita ${url} --header "Authorization: Bearer ${token}"`} />
           </TabsContent>
           <TabsContent value="desktop" className="flex flex-col gap-2">
             <p className="text-sm text-muted-foreground">Añade esto a claude_desktop_config.json y reinicia la app:</p>
             <CopyBlock
               text={JSON.stringify(
-                { mcpServers: { espacio: { command: "npx", args: ["-y", "mcp-remote", url, "--header", `Authorization: Bearer ${token}`] } } },
+                { mcpServers: { orbita: { command: "npx", args: ["-y", "mcp-remote", url, "--header", `Authorization: Bearer ${token}`] } } },
                 null,
                 2,
               )}
@@ -202,7 +202,7 @@ export function ConnectionsView({ tokens }: { tokens: Token[] }) {
           </TabsContent>
           <TabsContent value="cursor" className="flex flex-col gap-2">
             <p className="text-sm text-muted-foreground">Añade esto a .cursor/mcp.json:</p>
-            <CopyBlock text={JSON.stringify({ mcpServers: { espacio: { url, headers: { Authorization: `Bearer ${token}` } } } }, null, 2)} />
+            <CopyBlock text={JSON.stringify({ mcpServers: { orbita: { url, headers: { Authorization: `Bearer ${token}` } } } }, null, 2)} />
           </TabsContent>
         </Tabs>
         <p className="text-xs text-muted-foreground">

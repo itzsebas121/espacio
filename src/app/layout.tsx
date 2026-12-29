@@ -1,5 +1,5 @@
 /*!
- * Espacio — © Sebastián Tipán · Sebas Dev
+ * Órbita — © Sebastián Tipán · Sebas Dev
  */
 import type { Metadata } from "next";
 import { Geist_Mono, Inter, Plus_Jakarta_Sans } from "next/font/google";

@@ -1,7 +1,7 @@
 "use client";
 
 /*!
- * Espacio — menú de clic derecho propio.
+ * Órbita — menú de clic derecho propio.
  * © Sebastián Tipán · Sebas Dev
  * Sustituye el menú del navegador: copiar, cortar, pegar, enlaces, navegación y tema.
  * Mantén Mayús al hacer clic derecho para ver el menú original del navegador.

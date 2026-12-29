@@ -1,4 +1,4 @@
-# Espacio
+# Órbita
 
 > Diseñado y desarrollado por **Sebastián Tipán · Sebas Dev**.
 
@@ -44,7 +44,7 @@ Funciona en cualquier hosting de Next.js que construya desde Git (Vercel, Netlif
 
 1. **Neon**: crea un proyecto, copia la cadena de conexión y, en **Auth**, pulsa *Enable Auth* y copia la Auth URL.
 2. **Variables de entorno** en tu hosting: las de `.env.example`. Como mínimo `DATABASE_URL`, `NEON_AUTH_BASE_URL` y un `NEON_AUTH_COOKIE_SECRET` nuevo.
-3. **Dominio de confianza**: en Neon → Auth → *Domains*, añade el dominio de producción (p. ej. `https://espacio.vercel.app`).
+3. **Dominio de confianza**: en Neon → Auth → *Domains*, añade el dominio de producción (p. ej. `https://orbita.vercel.app`).
 4. **Google**: Neon trae claves compartidas para probar. Para producción crea un *ID de cliente OAuth* (aplicación web) en Google Cloud con la URI de redirección `{NEON_AUTH_BASE_URL}/callback/google` y pégalo en Neon → Auth → Google.
 5. Conecta el repositorio en el hosting. Cada push a `main` despliega y migra la base.
 

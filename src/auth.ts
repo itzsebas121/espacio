@@ -1,5 +1,5 @@
 /*!
- * Espacio — © Sebastián Tipán · Sebas Dev
+ * Órbita — © Sebastián Tipán · Sebas Dev
  * Inicio de sesión con Neon Auth (correo y contraseña, y Google).
  */
 import "server-only";

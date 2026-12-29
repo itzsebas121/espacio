@@ -1,5 +1,5 @@
 /*!
- * Espacio — almacenamiento de archivos compatible con S3 (Cloudflare R2, AWS S3, MinIO…).
+ * Órbita — almacenamiento de archivos compatible con S3 (Cloudflare R2, AWS S3, MinIO…).
  * © Sebastián Tipán · Sebas Dev
  * Se activa solo cuando están todas las variables S3_* de .env.example.
  */

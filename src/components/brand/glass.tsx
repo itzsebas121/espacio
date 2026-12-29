@@ -4,7 +4,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 /**
- * Superficie de vidrio reutilizable — sistema de diseño de Espacio (Sebas Dev).
+ * Superficie de vidrio reutilizable — sistema de diseño de Órbita (Sebas Dev).
  *
  * <Glass>…</Glass>                          panel por defecto
  * <Glass variant="strong" radius="xl">      más opaco (menús, modales)

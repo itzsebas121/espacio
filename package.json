@@ -1,7 +1,7 @@
 {
-  "name": "espacio",
+  "name": "orbita",
   "version": "0.1.0",
-  "description": "Espacio — espacio de trabajo con páginas, tareas y servidor MCP. Por Sebas Dev.",
+  "description": "Órbita — espacio de trabajo con páginas, tareas y servidor MCP. Por Sebas Dev.",
   "author": "Sebastián Tipán (Sebas Dev)",
   "private": true,
   "scripts": {

@@ -7,7 +7,7 @@ import { findTasks, insertTask, patchTask, removeTask } from "@/lib/core/tasks";
 import { ICON_KEYS, COLOR_KEYS } from "@/lib/page-icons";
 import { appendToPage, blocksToText, findPages, insertPage, readPage, textToBlocks } from "@/lib/core/pages";
 
-// Servidor MCP de Espacio: permite a asistentes de IA (Claude, Cursor, etc.)
+// Servidor MCP de Órbita: permite a asistentes de IA (Claude, Cursor, etc.)
 // leer y crear tareas y páginas en nombre del dueño del token.
 
 const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Usa el formato AAAA-MM-DD");
@@ -189,7 +189,7 @@ const handler = createMcpHandler(
       },
     );
   },
-  { serverInfo: { name: "espacio", version: "0.1.0" } },
+  { serverInfo: { name: "orbita", version: "0.1.0" } },
 );
 
 const authed = withMcpAuth(

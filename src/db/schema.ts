@@ -15,7 +15,7 @@ import {
  * la migración drizzle/0005_neon_auth_fk.sql.
  */
 
-/* ---------- Espacio ---------- */
+/* ---------- Órbita ---------- */
 
 export const pages = pgTable(
   "page",
