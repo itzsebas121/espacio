@@ -1,0 +1,254 @@
+/*!
+ * Espacio — diseño y código por Sebastián Tipán · Sebas Dev
+ * Identidad "Aurora": violeta + cian sobre superficies de vidrio.
+ */
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.75rem;
+
+  /* Marca */
+  --brand: #6d5dfc;
+  --brand-2: #22c3e6;
+  --brand-gradient: linear-gradient(135deg, #7b61ff 0%, #5b8cff 50%, #22c3e6 100%);
+
+  /* Lienzo */
+  --canvas: #f4f3fb;
+  --glow-1: rgb(123 97 255 / 0.22);
+  --glow-2: rgb(34 195 230 / 0.18);
+  --glow-3: rgb(255 140 200 / 0.12);
+
+  /* Vidrio */
+  --glass-bg: rgb(255 255 255 / 0.62);
+  --glass-bg-strong: rgb(255 255 255 / 0.82);
+  --glass-bg-subtle: rgb(255 255 255 / 0.38);
+  --glass-border: rgb(255 255 255 / 0.75);
+  --glass-edge: rgb(20 18 60 / 0.07);
+  --glass-shadow: 0 1px 0 0 rgb(255 255 255 / 0.6) inset, 0 8px 32px -12px rgb(40 30 120 / 0.18);
+  --glass-blur: 18px;
+
+  --background: transparent;
+  --foreground: #1d1b33;
+  --card: var(--glass-bg);
+  --card-foreground: #1d1b33;
+  --popover: var(--glass-bg-strong);
+  --popover-foreground: #1d1b33;
+  --primary: #6d5dfc;
+  --primary-foreground: #ffffff;
+  --secondary: rgb(109 93 252 / 0.08);
+  --secondary-foreground: #2c2870;
+  --muted: rgb(29 27 51 / 0.04);
+  --muted-foreground: #6b6890;
+  --accent: rgb(109 93 252 / 0.08);
+  --accent-foreground: #1d1b33;
+  --destructive: #e5484d;
+  --border: rgb(29 27 51 / 0.09);
+  --input: rgb(29 27 51 / 0.12);
+  --ring: rgb(109 93 252 / 0.45);
+  --sidebar: var(--glass-bg-subtle);
+  --sidebar-foreground: #4b4870;
+  --sidebar-primary: #6d5dfc;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgb(109 93 252 / 0.1);
+  --sidebar-accent-foreground: #1d1b33;
+  --sidebar-border: rgb(255 255 255 / 0.6);
+  --sidebar-ring: rgb(109 93 252 / 0.45);
+
+  --tag-gray: rgb(29 27 51 / 0.07);
+  --tag-blue: rgb(91 140 255 / 0.16);
+  --tag-green: rgb(32 180 120 / 0.16);
+  --tag-yellow: rgb(245 170 30 / 0.2);
+  --tag-red: rgb(229 72 77 / 0.15);
+  --tag-fg: #2a2846;
+}
+
+.dark {
+  --brand: #8b7bff;
+  --brand-2: #38d3f0;
+
+  --canvas: #0a0b14;
+  --glow-1: rgb(123 97 255 / 0.26);
+  --glow-2: rgb(34 195 230 / 0.16);
+  --glow-3: rgb(255 120 190 / 0.08);
+
+  --glass-bg: rgb(28 28 48 / 0.55);
+  --glass-bg-strong: rgb(30 30 52 / 0.82);
+  --glass-bg-subtle: rgb(24 24 42 / 0.4);
+  --glass-border: rgb(255 255 255 / 0.09);
+  --glass-edge: rgb(0 0 0 / 0.3);
+  --glass-shadow: 0 1px 0 0 rgb(255 255 255 / 0.06) inset, 0 12px 40px -12px rgb(0 0 0 / 0.6);
+
+  --foreground: #e9e8f5;
+  --card-foreground: #e9e8f5;
+  --popover-foreground: #e9e8f5;
+  --primary: #8b7bff;
+  --primary-foreground: #0d0c1d;
+  --secondary: rgb(139 123 255 / 0.14);
+  --secondary-foreground: #e2ddff;
+  --muted: rgb(255 255 255 / 0.04);
+  --muted-foreground: #9a98b8;
+  --accent: rgb(139 123 255 / 0.14);
+  --accent-foreground: #f1f0ff;
+  --destructive: #ff6369;
+  --border: rgb(255 255 255 / 0.08);
+  --input: rgb(255 255 255 / 0.12);
+  --ring: rgb(139 123 255 / 0.5);
+  --sidebar-foreground: #b4b2d0;
+  --sidebar-primary: #8b7bff;
+  --sidebar-primary-foreground: #0d0c1d;
+  --sidebar-accent: rgb(139 123 255 / 0.14);
+  --sidebar-accent-foreground: #f1f0ff;
+  --sidebar-border: rgb(255 255 255 / 0.07);
+
+  --tag-gray: rgb(255 255 255 / 0.08);
+  --tag-blue: rgb(91 140 255 / 0.24);
+  --tag-green: rgb(32 200 130 / 0.22);
+  --tag-yellow: rgb(245 180 40 / 0.22);
+  --tag-red: rgb(255 99 105 / 0.22);
+  --tag-fg: #ecebf7;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --color-canvas: var(--canvas);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-tag-gray: var(--tag-gray);
+  --color-tag-blue: var(--tag-blue);
+  --color-tag-green: var(--tag-green);
+  --color-tag-yellow: var(--tag-yellow);
+  --color-tag-red: var(--tag-red);
+  --color-tag-fg: var(--tag-fg);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+/* ---------- Utilidades de vidrio (reutilizables en cualquier componente) ---------- */
+
+@utility glass {
+  background-color: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), 0 0 0 1px var(--glass-edge);
+  backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(170%);
+}
+@utility glass-strong {
+  background-color: var(--glass-bg-strong);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), 0 0 0 1px var(--glass-edge);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+}
+@utility glass-subtle {
+  background-color: var(--glass-bg-subtle);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+}
+@utility text-brand-gradient {
+  background-image: var(--brand-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+@utility bg-brand-gradient {
+  background-image: var(--brand-gradient);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body {
+    @apply h-full;
+  }
+  body {
+    @apply bg-canvas text-foreground font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+  }
+
+  /* Menús, diálogos y paneles de shadcn heredan el vidrio. */
+  [data-slot="popover-content"],
+  [data-slot="dropdown-menu-content"],
+  [data-slot="context-menu-content"],
+  [data-slot="dropdown-menu-sub-content"],
+  [data-slot="select-content"],
+  [data-slot="dialog-content"],
+  [data-slot="alert-dialog-content"],
+  [data-slot="sheet-content"] {
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+  }
+  [data-slot="sidebar-inner"] {
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+  }
+  [data-slot="sidebar-inset"] {
+    background: transparent;
+  }
+}
+
+/* Editor de bloques sobre vidrio */
+.bn-container.bn-mantine {
+  --bn-colors-editor-background: transparent;
+  --bn-colors-editor-text: var(--foreground);
+  --bn-colors-menu-background: var(--glass-bg-strong);
+  --bn-colors-menu-text: var(--popover-foreground);
+  --bn-colors-hovered-background: var(--accent);
+  --bn-colors-selected-background: var(--accent);
+  --bn-colors-border: var(--border);
+  --bn-colors-side-menu: var(--muted-foreground);
+  --bn-font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+.bn-container.bn-mantine .bn-editor {
+  background-color: transparent;
+  color: var(--foreground);
+  font-size: 16px;
+  line-height: 1.65;
+}
+.bn-container .bn-suggestion-menu,
+.bn-container .bn-toolbar,
+.bn-container [role="menu"] {
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+}
